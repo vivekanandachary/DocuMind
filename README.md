@@ -2,6 +2,7 @@
 
 DocuMind is a document question-answering assistant. You upload PDF or Word files, ask questions in a chat, and it answers using only the text in those files, with the document name and page number for every answer. If the answer is not in the documents, it says so.
 
+live demo:https://documind-w47vj8ldpp7xpcgxsnmqbh.streamlit.app/
 ## What it does
 - Reads PDF and DOCX files (several at once)
 - Cuts each page into small chunks, so page numbers stay exact
